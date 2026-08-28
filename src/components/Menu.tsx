@@ -137,9 +137,6 @@ function Card({
             </svg>
           </a>
         </div>
-
-      </div>
-    </motion.div>
         </div>
       </motion.div>
     </motion.div>
