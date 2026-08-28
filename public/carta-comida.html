@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta | The Kahú</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        kahu: {
+                            bg: '#1c1917',     /* stone-950 */
+                            card: '#292524',   /* stone-900 (El marco) */
+                            amber: '#f59e0b',  /* amber-500 */
+                            text: '#d6d3d1'    /* stone-300 */
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['"Playfair Display"', 'serif'],
+                        body: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
+        
+        body {
+            background-color: #1c1917;
+            color: #d6d3d1;
+            -webkit-font-smoothing: antialiased;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        ::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="font-body min-h-screen flex flex-col pb-28 selection:bg-kahu-amber selection:text-black">
+
+    <!-- CABECERA FIJA -->
+    <header class="sticky top-0 z-50 bg-[#1c1917]/90 backdrop-blur-md border-b border-stone-800 px-6 py-4 shadow-lg">
+        <div class="mx-auto flex w-full max-w-5xl items-center justify-between">
+            <div>
+                <h1 class="font-heading text-3xl font-bold tracking-wider text-white uppercase">The Kahú</h1>
+                <p class="text-[10px] text-stone-400 uppercase tracking-[0.2em] mt-1 font-bold">Desde 2012</p>
+            </div>
+            <a href="/" class="flex items-center gap-2 rounded-full bg-stone-800 px-4 py-2 text-xs font-bold uppercase tracking-wide text-stone-300 hover:bg-stone-700 hover:text-white transition-colors">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                Volver
+            </a>
+        </div>
+    </header>
+
+    <!-- CONTENIDO DE LA CARTA (Unificado en grandes marcos) -->
+    <main class="mx-auto mt-8 flex-grow w-full max-w-5xl space-y-14 p-4 md:p-8">
+
+        <!-- SUGERENCIAS -->
+        <section>
+            <div class="flex justify-between items-end mb-4 border-b border-stone-800 pb-2">
+                <h2 class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wide text-white">Sugerencias</h2>
+                <span class="text-kahu-amber font-bold text-xs md:text-sm text-right uppercase">* Tapa / Media</span>
+            </div>
+            <div class="bg-kahu-card rounded-xl p-6 border border-stone-800 shadow-md">
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-y-5 gap-x-12 text-sm text-stone-200 font-medium uppercase">
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Ventresca atún plancha</span></div>
+                        <span class="text-kahu-amber shrink-0">7€ / 14€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Chipirones plancha</span></div>
+                        <span class="text-kahu-amber shrink-0">5€ / 10€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Castañuelas plancha</span></div>
+                        <span class="text-kahu-amber shrink-0">7€ / 14€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Flor de alcachofa</span></div>
+                        <span class="text-kahu-amber shrink-0">5,5€ / 11€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Setas, jamón crujiente, piñones y huevo codorniz</span></div>
+                        <span class="text-kahu-amber shrink-0">5,5€ / 11€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Langostino crujiente y mayonesa aguacate</span></div>
+                        <span class="text-kahu-amber shrink-0">5€ / 10€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Rejo pulpo al pimentón <span class="text-stone-500 normal-case text-xs">(Unidad)</span></span></div>
+                        <span class="text-kahu-amber shrink-0">14€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Ortiguillas</span></div>
+                        <span class="text-kahu-amber shrink-0">7,5€ / 15€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Ancas de ranas</span></div>
+                        <span class="text-kahu-amber shrink-0">5,5€ / 11€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Solomillo en base de pan, jamón, salmorejo y huevo</span></div>
+                        <span class="text-kahu-amber shrink-0">4€ / 8€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Tortillita de camarones</span></div>
+                        <span class="text-kahu-amber shrink-0">4,5€ / 9€</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- CROQUETAS & REVUELTOS (Estilo agrupado) -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-14">
+            
+            <!-- CROQUETAS (Idéntico a tu captura) -->
+            <section>
+                <div class="flex justify-between items-end mb-4 border-b border-stone-800 pb-2">
+                    <h2 class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wide text-white">Croquetas</h2>
+                    <span class="text-kahu-amber font-bold text-sm text-right">Media 8€ / Ración 16€</span>
+                </div>
+                <div class="bg-kahu-card rounded-xl p-6 border border-stone-800 shadow-md">
+                    <ul class="grid grid-cols-1 md:grid-cols-2 gap-y-5 gap-x-8 text-sm text-stone-200 font-medium uppercase">
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Gambas ajillo</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Bacon dátil</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Curry</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Gambas coco</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Queso</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Jamón</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Bacalao</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Pizza</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Puchero hierbabuena</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Queso cabra, miel, nueces</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- REVUELTOS -->
+            <section>
+                <div class="flex justify-between items-end mb-4 border-b border-stone-800 pb-2">
+                    <h2 class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wide text-white">Revueltos</h2>
+                    <span class="text-kahu-amber font-bold text-base text-right">9,5€</span>
+                </div>
+                <div class="bg-kahu-card rounded-xl p-6 border border-stone-800 shadow-md">
+                    <ul class="grid grid-cols-1 md:grid-cols-2 gap-y-5 gap-x-8 text-sm text-stone-200 font-medium uppercase">
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Chorizo picante</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Gulas</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Jamón</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Setas</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Bacon, cebolla</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Gambas</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+        <!-- SOLOMILLOS & ENSALADAS -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-14">
+            
+            <!-- SOLOMILLOS -->
+            <section>
+                <div class="flex justify-between items-end mb-4 border-b border-stone-800 pb-2">
+                    <h2 class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wide text-white">Solomillos</h2>
+                    <span class="text-kahu-amber font-bold text-sm text-right">Tapa 4€ / Media 8€</span>
+                </div>
+                <div class="bg-kahu-card rounded-xl p-6 border border-stone-800 shadow-md">
+                    <ul class="grid grid-cols-1 md:grid-cols-2 gap-y-5 gap-x-8 text-sm text-stone-200 font-medium uppercase">
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Castañas y vino dulce</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Curry</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Mostaza miel</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Whisky</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Roquefort</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Almendras</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Miel nueces</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Setas</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- ENSALADAS -->
+            <section>
+                <div class="flex justify-between items-end mb-4 border-b border-stone-800 pb-2">
+                    <h2 class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wide text-white">Ensaladas</h2>
+                    <span class="text-kahu-amber font-bold text-base text-right">9€</span>
+                </div>
+                <div class="bg-kahu-card rounded-xl p-6 border border-stone-800 shadow-md">
+                    <ul class="space-y-5 text-sm text-stone-200 font-medium uppercase">
+                        <li class="border-b border-stone-800/50 pb-3">
+                            <div class="flex gap-2 items-start font-bold text-white mb-1"><span class="text-stone-400 text-[10px] mt-1">▪</span> Kahú</div>
+                            <span class="text-stone-400 normal-case ml-4">Puerro, atún, tomate.</span>
+                        </li>
+                        <li class="border-b border-stone-800/50 pb-3">
+                            <div class="flex gap-2 items-start font-bold text-white mb-1"><span class="text-stone-400 text-[10px] mt-1">▪</span> Pueblo</div>
+                            <span class="text-stone-400 normal-case ml-4">Bacon, queso de cabra.</span>
+                        </li>
+                        <li>
+                            <div class="flex gap-2 items-start font-bold text-white mb-1"><span class="text-stone-400 text-[10px] mt-1">▪</span> Ahumada</div>
+                            <span class="text-stone-400 normal-case ml-4">Naranja, cebolla, salmón ahumado.</span>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+        <!-- PARA TAPEAR -->
+        <section>
+            <div class="flex justify-between items-end mb-4 border-b border-stone-800 pb-2">
+                <h2 class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wide text-white">Para Tapear</h2>
+                <span class="text-kahu-amber font-bold text-xs md:text-sm text-right uppercase">* Tapa / Media (O según indicado)</span>
+            </div>
+            <div class="bg-kahu-card rounded-xl p-6 border border-stone-800 shadow-md">
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-y-5 gap-x-12 text-sm text-stone-200 font-medium uppercase">
+                    
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Paté plancha con salsa violetas</span></div>
+                        <span class="text-kahu-amber shrink-0">5,5€ / 11€</span>
+                    </li>
+                    <li class="flex flex-col gap-1 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex justify-between items-start gap-4">
+                            <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Queso cabra frito con:</span></div>
+                            <span class="text-kahu-amber shrink-0">5,5€ / 11€</span>
+                        </div>
+                        <span class="text-stone-400 text-[11px] normal-case ml-4">- Mermelada fresa, mermelada pimiento o cebolla caramelizada.</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Queso cabra con frutos rojos</span></div>
+                        <span class="text-kahu-amber shrink-0">4€ / 8€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Berenjena, queso cabra, miel caña</span></div>
+                        <span class="text-kahu-amber shrink-0">4€ / 8€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Salchichas bacon</span></div>
+                        <span class="text-kahu-amber shrink-0">3,5€ / 7€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Salmorejo con huevo, jamón crujiente y picatostes</span></div>
+                        <span class="text-kahu-amber shrink-0">4€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Ensaladilla rusa</span></div>
+                        <span class="text-kahu-amber shrink-0">3,5€ / 7€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Ensaladilla pulpo</span></div>
+                        <span class="text-kahu-amber shrink-0">4€ / 8€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Anchoas con crema de queso</span></div>
+                        <span class="text-kahu-amber shrink-0">4,5€ / 9€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Gambón rebozado con mayonesa mango</span></div>
+                        <span class="text-kahu-amber shrink-0">4,5€ / 9€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Gambón al pimentón</span></div>
+                        <span class="text-kahu-amber shrink-0">5€ / 10€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Gambón al coco picante</span></div>
+                        <span class="text-kahu-amber shrink-0">5€ / 10€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Tosta salmón ahumado mermelada naranja</span></div>
+                        <span class="text-kahu-amber shrink-0">5,5€ / 11€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Salmón plancha con salsa naranja</span></div>
+                        <span class="text-kahu-amber shrink-0">7,5€ / 15€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Picada con gulas</span></div>
+                        <span class="text-kahu-amber shrink-0">5€ / 10€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Bacalao frito con salsa verde</span></div>
+                        <span class="text-kahu-amber shrink-0">5€ / 10€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Chocos fritos</span></div>
+                        <span class="text-kahu-amber shrink-0">Media 8€ / Ración 16€</span>
+                    </li>
+                    <li class="flex justify-between items-start gap-4">
+                        <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Adobo frito</span></div>
+                        <span class="text-kahu-amber shrink-0">Media 8€ / Ración 16€</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- MONTADITOS Y COMBINADOS -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-14">
+            
+            <!-- MONTADITOS -->
+            <section>
+                <div class="flex justify-between items-end mb-4 border-b border-stone-800 pb-2">
+                    <h2 class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wide text-white">Montaditos</h2>
+                </div>
+                <div class="bg-kahu-card rounded-xl p-6 border border-stone-800 shadow-md">
+                    <ul class="grid grid-cols-1 md:grid-cols-2 gap-y-5 gap-x-8 text-sm text-stone-200 font-medium uppercase">
+                        <li class="flex justify-between items-start gap-2 border-b border-stone-800/50 pb-2"><div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Pollo simple</span></div><span class="text-kahu-amber">3€</span></li>
+                        <li class="flex justify-between items-start gap-2 border-b border-stone-800/50 pb-2"><div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Pollo súper</span></div><span class="text-kahu-amber">5€</span></li>
+                        <li class="flex justify-between items-start gap-2 border-b border-stone-800/50 pb-2"><div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Lomo simple</span></div><span class="text-kahu-amber">3€</span></li>
+                        <li class="flex justify-between items-start gap-2 border-b border-stone-800/50 pb-2"><div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Lomo súper</span></div><span class="text-kahu-amber">5€</span></li>
+                        <li class="flex justify-between items-start gap-2 border-b border-stone-800/50 pb-2"><div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Hamburguesa simple</span></div><span class="text-kahu-amber">3€</span></li>
+                        <li class="flex justify-between items-start gap-2 border-b border-stone-800/50 pb-2"><div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Hamburguesa súper</span></div><span class="text-kahu-amber">5€</span></li>
+                        
+                        <li class="col-span-1 md:col-span-2 pt-2 flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Huevo americana con alioli</span></li>
+                        <li class="col-span-1 md:col-span-2 flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Atún con pimiento</span></li>
+                        <li class="col-span-1 md:col-span-2 flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Chorizo picante</span></li>
+                        <li class="col-span-1 md:col-span-2 flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Bacon queso</span></li>
+                        <li class="col-span-1 md:col-span-2 flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Criollo</span></li>
+                        <li class="col-span-1 md:col-span-2 flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Pollo aliñado empanado</span></li>
+                        <li class="col-span-1 md:col-span-2 flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Pollo empanado relleno de jamón y roquefort</span></li>
+                        <li class="col-span-1 md:col-span-2 flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Presa</span></li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- PLATOS COMBINADOS -->
+            <section>
+                <div class="flex justify-between items-end mb-4 border-b border-stone-800 pb-2">
+                    <h2 class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wide text-white">Platos Combinados</h2>
+                    <span class="text-kahu-amber font-bold text-base text-right">7,50€</span>
+                </div>
+                <div class="bg-kahu-card rounded-xl p-6 border border-stone-800 shadow-md">
+                    <ul class="space-y-5 text-sm text-stone-200 font-medium uppercase">
+                        <li class="flex gap-2 items-start border-b border-stone-800/50 pb-3"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Pollo aliñado empanado + huevo + patatas</span></li>
+                        <li class="flex gap-2 items-start border-b border-stone-800/50 pb-3"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Lomo + pimiento frito + huevo + patatas</span></li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Pollo empanado relleno jamón y roque + huevo + patatas</span></li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+        <!-- PATATAS, MINI TORTILLAS Y POSTRES -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-10">
+            
+            <!-- MINI TORTILLAS -->
+            <section>
+                <div class="flex justify-between items-end mb-4 border-b border-stone-800 pb-2">
+                    <h2 class="font-heading text-xl font-bold uppercase tracking-wide text-white">Mini Tortillas</h2>
+                    <span class="text-kahu-amber font-bold text-base">3,5€</span>
+                </div>
+                <div class="bg-kahu-card rounded-xl p-6 border border-stone-800 shadow-md h-full">
+                    <p class="text-xs text-kahu-amber font-bold mb-4 uppercase tracking-widest border-b border-stone-800/50 pb-2">1 Ingrediente a elegir.<br>Extra: 0,50€</p>
+                    <ul class="grid grid-cols-2 gap-y-4 gap-x-2 text-sm text-stone-200 font-medium uppercase">
+                        <li class="flex gap-1.5 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Simple</li>
+                        <li class="flex gap-1.5 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Queso</li>
+                        <li class="flex gap-1.5 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Atún</li>
+                        <li class="flex gap-1.5 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Cebollas</li>
+                        <li class="flex gap-1.5 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Pimientos</li>
+                        <li class="flex gap-1.5 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Jamón</li>
+                        <li class="flex gap-1.5 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Chorizo p.</li>
+                        <li class="flex gap-1.5 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Bacon</li>
+                        <li class="flex gap-1.5 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Gambas</li>
+                        <li class="flex gap-1.5 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Gulas</li>
+                        <li class="flex gap-1.5 items-start col-span-2"><span class="text-stone-400 text-[10px] mt-1">▪</span> Setas</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- PATATAS FRITAS -->
+            <section>
+                <div class="flex justify-between items-end mb-4 border-b border-stone-800 pb-2">
+                    <h2 class="font-heading text-xl font-bold uppercase tracking-wide text-white">Patatas Fritas</h2>
+                </div>
+                <div class="bg-kahu-card rounded-xl p-6 border border-stone-800 shadow-md h-full">
+                    <p class="text-xs text-kahu-amber font-bold mb-4 uppercase tracking-widest border-b border-stone-800/50 pb-2">1 Salsa a elegir.<br>Salsa extra 0,50€</p>
+                    <ul class="grid grid-cols-2 gap-y-4 gap-x-2 text-sm text-stone-200 font-medium uppercase">
+                        <li class="flex gap-1.5 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Mostaza m.</li>
+                        <li class="flex gap-1.5 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Brava</li>
+                        <li class="flex gap-1.5 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Alioli</li>
+                        <li class="flex gap-1.5 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Roquefort</li>
+                        <li class="flex gap-1.5 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Whisky</li>
+                        <li class="flex gap-1.5 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Ketchup</li>
+                        <li class="flex gap-1.5 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Mayonesa</li>
+                        <li class="flex gap-1.5 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> BBQ</li>
+                        <li class="flex gap-1.5 items-start col-span-2"><span class="text-stone-400 text-[10px] mt-1">▪</span> Coco picante</li>
+                        
+                    </ul>
+                </div>
+            </section>
+
+            <!-- POSTRES -->
+            <section>
+                <div class="flex justify-between items-end mb-4 border-b border-stone-800 pb-2">
+                    <h2 class="font-heading text-xl font-bold uppercase tracking-wide text-white">Postres</h2>
+                </div>
+                <div class="bg-kahu-card rounded-xl p-6 border border-stone-800 shadow-md h-full">
+                    <ul class="space-y-5 text-sm text-stone-200 font-medium uppercase">
+                        <li class="flex gap-2 items-start border-b border-stone-800/50 pb-3"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Gofre con nata</span></li>
+                        <li class="flex gap-2 items-start border-b border-stone-800/50 pb-3"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Coulant de chocolate</span></li>
+                        <li class="flex flex-col gap-1">
+                            <div class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Croquetas Caseras <span class="text-stone-500 text-xs normal-case">(3 uds)</span></span></div>
+                            <ul class="text-xs text-stone-400 ml-4 mt-2 space-y-1.5 normal-case">
+                                <li>- Chocolate blanco y fresas</li>
+                                <li>- Chocolate negro y menta</li>
+                                <li>- Arroz con leche</li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <!-- MENÚ INFERIOR FLOTANTE -->
+    <div class="fixed bottom-6 w-full flex justify-center z-50 pointer-events-none">
+        <nav class="pointer-events-auto bg-[#1c1917] text-stone-300 px-8 py-3 rounded-full flex gap-6 items-center shadow-[0_0_20px_rgba(245,158,11,0.15)] font-bold text-sm tracking-widest uppercase border border-stone-700">
+            <a href="/" class="flex items-center gap-2 hover:text-kahu-amber transition-colors">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                Inicio
+            </a>
+            <span class="text-stone-700">|</span>
+            <button onclick="alert('Pide la carta de alérgenos al personal.')" class="flex items-center gap-2 hover:text-kahu-amber transition-colors">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                Alérgenos
+            </button>
+        </nav>
+    </div>
+
+</body>
+</html>

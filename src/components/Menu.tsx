@@ -8,6 +8,7 @@ const PILLARS = [
     title: 'El Sabor',
     desc: 'Calamares en su tinta, tortilla y las icónicas croquetas clásicas. 12 variedades que cambian la regla.',
     img: 'https://images.pexels.com/photos/30877123/pexels-photo-30877123.jpeg?auto=compress&cs=tinysrgb&w=900',
+    link: '/public/carta-comidas.html',
   },
   {
     icon: Beer,
