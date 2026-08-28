@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carta de Copas y Bebidas | The Kahú</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        kahu: {
+                            bg: '#1c1917',     
+                            card: '#292524',   
+                            amber: '#f59e0b',  
+                            text: '#d6d3d1'    
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['"Playfair Display"', 'serif'],
+                        body: ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap');
+        
+        body {
+            background-color: #1c1917;
+            color: #d6d3d1;
+            -webkit-font-smoothing: antialiased;
+            -webkit-tap-highlight-color: transparent;
+        }
+        
+        ::-webkit-scrollbar { display: none; }
+    </style>
+</head>
+<body class="font-body min-h-screen flex flex-col pb-28 selection:bg-kahu-amber selection:text-black">
+
+    <!-- CABECERA FIJA -->
+    <header class="sticky top-0 z-50 bg-[#1c1917]/90 backdrop-blur-md border-b border-stone-800 px-6 py-4 shadow-lg">
+        <div class="mx-auto flex w-full max-w-5xl items-center justify-between">
+            <div>
+                <h1 class="font-heading text-3xl font-bold tracking-wider text-white uppercase">The Kahú</h1>
+                <p class="text-[10px] text-stone-400 uppercase tracking-[0.2em] mt-1 font-bold">Copas & Cócteles de Autor</p>
+            </div>
+            <a href="/" class="flex items-center gap-2 rounded-full bg-stone-800 px-4 py-2 text-xs font-bold uppercase tracking-wide text-stone-300 hover:bg-stone-700 hover:text-white transition-colors">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"></path></svg>
+                Volver
+            </a>
+        </div>
+    </header>
+
+    <!-- CONTENIDO DE LA CARTA -->
+    <main class="mx-auto mt-8 flex-grow w-full max-w-5xl space-y-14 p-4 md:p-8">
+
+        <!-- GINEBRAS Y GIN TONICS -->
+        <section>
+            <div class="flex justify-between items-end mb-4 border-b border-stone-800 pb-2">
+                <h2 class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wide text-white">Ginebras & Gin Tonics</h2>
+                <span class="text-kahu-amber font-bold text-xs md:text-sm text-right uppercase">* Especialidad con Laurel</span>
+            </div>
+            <div class="bg-kahu-card rounded-xl p-6 border border-stone-800 shadow-md">
+                <ul class="grid grid-cols-1 md:grid-cols-2 gap-y-5 gap-x-12 text-sm text-stone-200 font-medium uppercase">
+                    <li class="flex flex-col gap-1 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start font-bold"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Seagram's Extra Dry</span></div>
+                    </li>
+                    <li class="flex flex-col gap-1 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start font-bold"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Puerto de Indias</span></div>
+                        <span class="text-stone-400 text-[11px] normal-case ml-4">- Fresa / Blackberry.</span>
+                    </li>
+                    <li class="flex flex-col gap-1 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start font-bold"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Nordés</span></div>
+                        <span class="text-stone-400 text-[11px] normal-case ml-4">- Con uva albariño y botánicos gallegos.</span>
+                    </li>
+                    <li class="flex flex-col gap-1 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start font-bold"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Hendrick's</span></div>
+                        <span class="text-stone-400 text-[11px] normal-case ml-4">- Servido con pepino fresco y rosas.</span>
+                    </li>
+                    <li class="flex flex-col gap-1 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start font-bold"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Larios 12 / Larios Rosé</span></div>
+                    </li>
+                    <li class="flex flex-col gap-1 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start font-bold"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Tanqueray No. Ten</span></div>
+                    </li>
+                    <li class="flex flex-col gap-1 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start font-bold"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Martin Miller's</span></div>
+                    </li>
+                    <li class="flex flex-col gap-1 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start font-bold"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Brockmans</span></div>
+                        <span class="text-stone-400 text-[11px] normal-case ml-4">- Intensamente suave con notas de frutos rojos.</span>
+                    </li>
+                    <li class="flex flex-col gap-1 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start font-bold"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Bombay Sapphire</span></div>
+                    </li>
+                    <li class="flex flex-col gap-1 border-b border-stone-800/50 pb-2 md:border-none md:pb-0">
+                        <div class="flex gap-2 items-start font-bold"><span class="text-stone-400 text-[10px] mt-1">▪</span> <span>Roku Gin (Japonesa)</span></div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- RONES Y WHISKIES -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-14">
+            
+            <!-- RONES -->
+            <section>
+                <div class="flex justify-between items-end mb-4 border-b border-stone-800 pb-2">
+                    <h2 class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wide text-white">Rones Añejos</h2>
+                </div>
+                <div class="bg-kahu-card rounded-xl p-6 border border-stone-800 shadow-md">
+                    <ul class="grid grid-cols-1 gap-y-5 text-sm text-stone-200 font-medium uppercase">
+                        <li class="flex gap-2 items-start border-b border-stone-800/50 pb-2"><span class="text-stone-400 text-[10px] mt-1">▪</span> Barceló Añejo / Imperial</li>
+                        <li class="flex gap-2 items-start border-b border-stone-800/50 pb-2"><span class="text-stone-400 text-[10px] mt-1">▪</span> Brugal Extra Viejo</li>
+                        <li class="flex gap-2 items-start border-b border-stone-800/50 pb-2"><span class="text-stone-400 text-[10px] mt-1">▪</span> Santa Teresa 1796</li>
+                        <li class="flex gap-2 items-start border-b border-stone-800/50 pb-2"><span class="text-stone-400 text-[10px] mt-1">▪</span> Cacique 500</li>
+                        <li class="flex gap-2 items-start border-b border-stone-800/50 pb-2"><span class="text-stone-400 text-[10px] mt-1">▪</span> Flor de Caña 12 Años</li>
+                        <li class="flex gap-2 items-start border-b border-stone-800/50 pb-2"><span class="text-stone-400 text-[10px] mt-1">▪</span> Matusalem 15 Años</li>
+                        <li class="flex gap-2 items-start border-b border-stone-800/50 pb-2"><span class="text-stone-400 text-[10px] mt-1">▪</span> Havana Club 7</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Ron Zacapa 23</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- WHISKIES Y BOURBONS -->
+            <section>
+                <div class="flex justify-between items-end mb-4 border-b border-stone-800 pb-2">
+                    <h2 class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wide text-white">Whiskies & Bourbons</h2>
+                </div>
+                <div class="bg-kahu-card rounded-xl p-6 border border-stone-800 shadow-md">
+                    <ul class="grid grid-cols-1 gap-y-5 text-sm text-stone-200 font-medium uppercase">
+                        <li class="flex gap-2 items-start border-b border-stone-800/50 pb-2"><span class="text-stone-400 text-[10px] mt-1">▪</span> Jameson (Irlandés)</li>
+                        <li class="flex gap-2 items-start border-b border-stone-800/50 pb-2"><span class="text-stone-400 text-[10px] mt-1">▪</span> Johnnie Walker Black Label</li>
+                        <li class="flex gap-2 items-start border-b border-stone-800/50 pb-2"><span class="text-stone-400 text-[10px] mt-1">▪</span> Glenfiddich 12 (Single Malt)</li>
+                        <li class="flex gap-2 items-start border-b border-stone-800/50 pb-2"><span class="text-stone-400 text-[10px] mt-1">▪</span> Macallan Double Cask 12</li>
+                        <li class="flex gap-2 items-start border-b border-stone-800/50 pb-2"><span class="text-stone-400 text-[10px] mt-1">▪</span> Jack Daniel's Old No. 7</li>
+                        <li class="flex gap-2 items-start border-b border-stone-800/50 pb-2"><span class="text-stone-400 text-[10px] mt-1">▪</span> Maker's Mark (Bourbon)</li>
+                        <li class="flex gap-2 items-start border-b border-stone-800/50 pb-2"><span class="text-stone-400 text-[10px] mt-1">▪</span> Hibiki Japanese Harmony</li>
+                        <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Cardhu 12 Años</li>
+                    </ul>
+                </div>
+            </section>
+        </div>
+
+        <!-- CÓCTELES, VODKA Y LICORES -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-14">
+            
+            <!-- CÓCTELES DE AUTOR -->
+            <section>
+                <div class="flex justify-between items-end mb-4 border-b border-stone-800 pb-2">
+                    <h2 class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wide text-white">Coctelería</h2>
+                </div>
+                <div class="bg-kahu-card rounded-xl p-6 border border-stone-800 shadow-md">
+                    <ul class="space-y-5 text-sm text-stone-200 font-medium uppercase">
+                        <li class="border-b border-stone-800/50 pb-3">
+                            <div class="flex gap-2 items-start font-bold text-kahu-amber mb-1"><span class="text-stone-400 text-[10px] mt-1">▪</span> Kahú Special Gin Tonic</div>
+                            <span class="text-stone-400 normal-case ml-4">Ginebra premium, tónica fever-tree, hoja de laurel tostada y pimienta rosa.</span>
+                        </li>
+                        <li class="border-b border-stone-800/50 pb-3">
+                            <div class="flex gap-2 items-start font-bold text-white mb-1"><span class="text-stone-400 text-[10px] mt-1">▪</span> Mojito Cubano / Fresa</div>
+                            <span class="text-stone-400 normal-case ml-4">Ron blanco, hierbabuena, lima fresca, azúcar de caña y soda.</span>
+                        </li>
+                        <li class="border-b border-stone-800/50 pb-3">
+                            <div class="flex gap-2 items-start font-bold text-white mb-1"><span class="text-stone-400 text-[10px] mt-1">▪</span> Espresso Martini</div>
+                            <span class="text-stone-400 normal-case ml-4">Vodka, licor de café y un shot de espresso 100% arábica.</span>
+                        </li>
+                        <li class="border-b border-stone-800/50 pb-3">
+                            <div class="flex gap-2 items-start font-bold text-white mb-1"><span class="text-stone-400 text-[10px] mt-1">▪</span> Aperol Spritz</div>
+                            <span class="text-stone-400 normal-case ml-4">Aperol, cava, golpe de soda y rodaja de naranja.</span>
+                        </li>
+                        <li>
+                            <div class="flex gap-2 items-start font-bold text-white mb-1"><span class="text-stone-400 text-[10px] mt-1">▪</span> Margarita Clásica</div>
+                            <span class="text-stone-400 normal-case ml-4">Tequila reposado, triple sec, lima fresca y borde de sal.</span>
+                        </li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- VODKA Y LICORES -->
+            <section class="space-y-14">
+                <!-- VODKAS -->
+                <div>
+                    <div class="flex justify-between items-end mb-4 border-b border-stone-800 pb-2">
+                        <h2 class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wide text-white">Vodkas Premium</h2>
+                    </div>
+                    <div class="bg-kahu-card rounded-xl p-6 border border-stone-800 shadow-md">
+                        <ul class="grid grid-cols-2 gap-y-4 gap-x-4 text-sm text-stone-200 font-medium uppercase">
+                            <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Absolut</li>
+                            <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Grey Goose</li>
+                            <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Beluga Noble</li>
+                            <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Cîroc</li>
+                            <li class="flex gap-2 items-start col-span-2"><span class="text-stone-400 text-[10px] mt-1">▪</span> Smirnoff</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- CHUPITOS Y LICORES -->
+                <div>
+                    <div class="flex justify-between items-end mb-4 border-b border-stone-800 pb-2">
+                        <h2 class="font-heading text-2xl md:text-3xl font-bold uppercase tracking-wide text-white">Chupitos & Licores</h2>
+                    </div>
+                    <div class="bg-kahu-card rounded-xl p-6 border border-stone-800 shadow-md">
+                        <ul class="grid grid-cols-2 gap-y-4 gap-x-4 text-sm text-stone-200 font-medium uppercase">
+                            <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Jägermeister</li>
+                            <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Ruavieja Hierbas</li>
+                            <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Crema de Orujo</li>
+                            <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Baileys</li>
+                            <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Tequila Rose</li>
+                            <li class="flex gap-2 items-start"><span class="text-stone-400 text-[10px] mt-1">▪</span> Fireball</li>
+                            <li class="flex gap-2 items-start col-span-2"><span class="text-stone-400 text-[10px] mt-1">▪</span> Tequila Don Julio</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+    </main>
+
+    <!-- MENÚ INFERIOR FLOTANTE -->
+    <div class="fixed bottom-6 w-full flex justify-center z-50 pointer-events-none">
+        <nav class="pointer-events-auto bg-[#1c1917] text-stone-300 px-8 py-3 rounded-full flex gap-6 items-center shadow-[0_0_20px_rgba(245,158,11,0.15)] font-bold text-sm tracking-widest uppercase border border-stone-700">
+            <a href="/" class="flex items-center gap-2 hover:text-kahu-amber transition-colors">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                Inicio
+            </a>
+            <span class="text-stone-700">|</span>
+            <a href="/carta-cervezas.html" class="flex items-center gap-2 hover:text-kahu-amber transition-colors">
+                <svg class="h-4 w-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 3h2l.4 2M7 13h10l4-8H5.4M7 13L5.4 5M7 13l-2.293 2.293c-.63.63-.184 1.707.707 1.707H17m0 0a2 2 0 100 4 2 2 0 000-4zm-8 2a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
+                Ver Cervezas
+            </a>
+        </nav>
+    </div>
+</body>
+</html>
