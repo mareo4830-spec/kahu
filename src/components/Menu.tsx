@@ -8,19 +8,24 @@ const PILLARS = [
     title: 'El Sabor',
     desc: 'Calamares en su tinta, tortilla y las icónicas croquetas clásicas. 12 variedades que cambian la regla.',
     img: 'https://images.pexels.com/photos/30877123/pexels-photo-30877123.jpeg?auto=compress&cs=tinysrgb&w=900',
-    link: '/public/carta-comidas.html',
-  },
+    linkText: 'Ver comidas',
+    linkUrl: '/public/carta-comida.html'
+    },
   {
     icon: Beer,
     title: 'El Grifo',
     desc: 'Gran variedad de IPAs, lagers y tostadas. Tirada perfecta, temperatura exacta, espuma de pub.',
     img: 'https://images.pexels.com/photos/1267681/pexels-photo-1267681.jpeg?auto=compress&cs=tinysrgb&w=900',
+    linkText: 'Ver cervezas',
+    linkUrl: '/public/carta-cervezas.html',
   },
   {
     icon: Wine,
     title: 'La Copa',
     desc: 'El especial gin tonic con laurel. Coctelería de autor con la vuelta justa a cada clásico.',
     img: 'https://images.pexels.com/photos/7376780/pexels-photo-7376780.jpeg?auto=compress&cs=tinysrgb&w=900',
+    linkText: 'Ver bebidas',
+    linkUrl: '/public/carta-bebidas.html',
   },
 ];
 
@@ -52,12 +57,16 @@ function Card({
   desc,
   img,
   index,
+  linkText,
+  linkUrl,
 }: {
   icon: typeof Beer;
   title: string;
   desc: string;
   img: string;
   index: number;
+  LinkText: string;
+  LinkUrl: string;
 }) {
   const ref = useRef<HTMLDivElement>(null);
   const x = useMotionValue(0);
@@ -108,6 +117,29 @@ function Card({
             {desc}
           </p>
           <div className="mt-6 h-px w-full bg-gradient-to-r from-gold-400/30 via-gold-400/10 to-transparent" />
+          <p className="mt-3 font-sans text-sm font-light leading-relaxed text-stone-400">
+          {desc}
+        </p>
+        <div className="mt-6 h-px w-full bg-gradient-to-r from-gold-400/30 via-gold-400/10 to-transparent" />
+        <div className="mt-4">
+          <a 
+            href={linkUrl} 
+            className="group inline-flex items-center text-sm font-semibold tracking-wide text-amber-500 hover:text-amber-400 transition-colors uppercase"
+          >
+            {linkText}
+            <svg 
+              className="ml-2 h-4 w-4 transition-transform group-hover:translate-x-1" 
+              fill="none" 
+              stroke="currentColor" 
+              viewBox="0 0 24 24"
+            >
+              <path strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+            </svg>
+          </a>
+        </div>
+
+      </div>
+    </motion.div>
         </div>
       </motion.div>
     </motion.div>
