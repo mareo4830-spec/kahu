@@ -24,7 +24,7 @@ const PILLARS = [
     title: 'La Copa',
     desc: 'El especial gin tonic con laurel. Coctelería de autor con la vuelta justa a cada clásico.',
     img: 'https://images.pexels.com/photos/7376780/pexels-photo-7376780.jpeg?auto=compress&cs=tinysrgb&w=900',
-    linkText: 'Ver bebidas',
+    linkText: 'Ver copas',
     linkUrl: '/carta-bebidas.html',
   },
 ];
