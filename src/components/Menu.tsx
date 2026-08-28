@@ -9,7 +9,7 @@ const PILLARS = [
     desc: 'Calamares en su tinta, tortilla y las icónicas croquetas clásicas. 12 variedades que cambian la regla.',
     img: 'https://images.pexels.com/photos/30877123/pexels-photo-30877123.jpeg?auto=compress&cs=tinysrgb&w=900',
     linkText: 'Ver comidas',
-    linkUrl: '/public/carta-comida.html'
+    linkUrl: '/carta-comida.html'
     },
   {
     icon: Beer,
@@ -17,7 +17,7 @@ const PILLARS = [
     desc: 'Gran variedad de IPAs, lagers y tostadas. Tirada perfecta, temperatura exacta, espuma de pub.',
     img: 'https://images.pexels.com/photos/1267681/pexels-photo-1267681.jpeg?auto=compress&cs=tinysrgb&w=900',
     linkText: 'Ver cervezas',
-    linkUrl: '/public/carta-cervezas.html',
+    linkUrl: '/carta-cervezas.html',
   },
   {
     icon: Wine,
@@ -25,7 +25,7 @@ const PILLARS = [
     desc: 'El especial gin tonic con laurel. Coctelería de autor con la vuelta justa a cada clásico.',
     img: 'https://images.pexels.com/photos/7376780/pexels-photo-7376780.jpeg?auto=compress&cs=tinysrgb&w=900',
     linkText: 'Ver bebidas',
-    linkUrl: '/public/carta-bebidas.html',
+    linkUrl: '/carta-bebidas.html',
   },
 ];
 
@@ -117,10 +117,6 @@ function Card({
             {desc}
           </p>
           <div className="mt-6 h-px w-full bg-gradient-to-r from-gold-400/30 via-gold-400/10 to-transparent" />
-          <p className="mt-3 font-sans text-sm font-light leading-relaxed text-stone-400">
-          {desc}
-        </p>
-        <div className="mt-6 h-px w-full bg-gradient-to-r from-gold-400/30 via-gold-400/10 to-transparent" />
         <div className="mt-4">
           <a 
             href={linkUrl} 
